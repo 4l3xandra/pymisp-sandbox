@@ -16,6 +16,7 @@ pip install pymisp python-dotenv urllib3
 Create a hidden .env file in the same directory as the script. Add your MISP instance IP and your API key:
 
 MISP_URL=https://[YOUR-MISP-IP]
+
 MISP_KEY=[YOUR_API_KEY]
 
 ### 4. Run the tool
